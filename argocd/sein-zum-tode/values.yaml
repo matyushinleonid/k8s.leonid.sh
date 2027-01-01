@@ -1,7 +1,7 @@
 image:
   repository: cr.yandex/crpo19gj048i31sr0f6k/sein-zum-tode
   pullPolicy: IfNotPresent
-  tag: sha-8acdcbc6041ea22f30c2c4b7ec802862ad519567
+  tag: sha-cbba37a1710ebba62e4be9d1e00313d43a85cabd
   digest: ""
 
 imagePullSecrets: []
@@ -84,7 +84,7 @@ botContent:
         - "Im Wind sich fröstelnd blaue Astern neigen."
   notification_rewards:
     lucky:
-      probability: 0.05
+      probability: 0.055
       prelude: "🍀 Lucky!"
       rtl_walk_ids:
         - "5465469325815074451"
@@ -133,7 +133,7 @@ botContent:
       ltr_arrow_emoji: ["➡️"]
       dead_emoji: ["☠️", "⚰️", "😵", "💀"]
     rare:
-      probability: 0.03
+      probability: 0.035
       prelude: "✨ Rare!"
       rtl_walk_ids:
         - "5337276388959330956"
